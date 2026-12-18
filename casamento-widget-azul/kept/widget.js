@@ -1,13 +1,13 @@
-// Contagem para o casamento: 9 de outubro de 2027. Vidro fosco sobre rosa, alianças, folha de calendário.
+// Contagem para o casamento: 9 de outubro de 2027. Vidro fosco sobre azul-marinho, alianças, folha de calendário.
 const M = Modifier, P = ColorProvider, { Normal, SemiBold, Bold } = FontWeight, middle = Alignment.CenterVertically;
 const fade = (color, alpha) => (typeof color === "string" ? Color(color) : color).copy({ alpha });
 const K = {
-  top: P("#F8E1E4", "#55303B"), bottom: P("#E2AEB6", "#26131A"),
-  ink: P("#3B1820", "#FBE9EC"), soft: P("#6A3541", "#F2DDE2"),
-  glass: P(fade("#FFFFFF", 0.42), fade("#FFFFFF", 0.09)), rim: P(fade("#FFFFFF", 0.85), fade("#FFFFFF", 0.24)),
-  blobA: P("#F3C1C9", "#7A3A4C"), blobB: P("#FBEFE6", "#3E2A44"),
-  accent: P("#8E3B4A", "#F4B9C3"), onAccent: P("#FFFFFF", "#3B1820"), track: P(fade("#3B1820", 0.16), fade("#FBE9EC", 0.18)),
-  gold: P("#A8761F", "#E3B95F"), gold2: P("#D1A040", "#F5D688"), gem: P("#FFFFFF", "#FFFFFF"),
+  top: P("#1F3B70", "#16294F"), bottom: P("#0B1733", "#060C1C"),
+  ink: P("#FFFFFF", "#F2F6FF"), soft: P("#D3DEF5", "#C3D0EA"),
+  glass: P(fade("#FFFFFF", 0.12), fade("#FFFFFF", 0.08)), rim: P(fade("#FFFFFF", 0.34), fade("#FFFFFF", 0.22)),
+  blobA: P("#2A4F8E", "#1E3C72"), blobB: P("#162E62", "#0F2148"),
+  accent: P("#9CC2FF", "#8DB6FF"), onAccent: P("#0B1733", "#0B1733"), track: P(fade("#FFFFFF", 0.18), fade("#FFFFFF", 0.16)),
+  gold: P("#D9AE55", "#E3B95F"), gold2: P("#F2CF7C", "#F5D688"), gem: P("#FFFFFF", "#FFFFFF"),
 };
 const WED = { y: 2027, m: 10, d: 9 }, START = [2026, 12, 18], LOC = "pt-PT";
 
@@ -66,7 +66,7 @@ widget = {
         { data: Array.from({ length: total }, (_, i) => (i < gone ? 0 : 1)), columns: c, gap: 0.3, shape: "circle", color: K.accent, empty: K.track })); };
     const caption = phase === "after" ? plural(nextAnn - today, "dia", "dias") + " para o aniversário" : "um ponto por cada dia";
 
-    // Layers: the rose ground, two soft blobs for the glass to sit on, then one frosted pane that holds the words.
+    // Layers: the navy ground, two soft blobs for the glass to sit on, then one frosted pane that holds the words.
     const blobs = Canvas(M.matchParentSize(), { viewport: [100, 100], contentScale: ContentScale.FillBounds }, d => { d.drawCircle({ color: K.blobA, radius: 34, center: Offset(88, 16) }); d.drawCircle({ color: K.blobB, radius: 28, center: Offset(10, 92) }); });
     const pane = content => Box(M.fillMaxSize().padding(O).clip(WidgetCornerShape).background(K.glass).border(1.5, K.rim, WidgetCornerShape).padding(I), content);
     const root = content => Surface({ color: Brush.verticalGradient([K.top, K.bottom]), contentColor: K.ink }, Box(M.fillMaxSize(), blobs, pane(content)));
