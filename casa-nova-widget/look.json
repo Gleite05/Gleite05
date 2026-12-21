@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "days left until moving to the new house: planned 26 December, at the latest 31 December; the planned date can shift between them",
+  "asked": "dark blue, modern (from an earlier widget)",
+  "theme": "moving house",
+  "manner": null,
+  "build": "holidays",
+  "ideas": [
+    {"name": "Day strip", "body": "next layout, a row of day tiles 21 to 31 Dec, planned day lit, the window 26-31 marked", "move": "keys", "holds": "big number = days to planned day, tiles = the window up to 31", "own": false, "ground": "#0F1B33 navy, #1B2A4A box, #F2B84B amber, #FFFFFF ink; dark #0A1224, #16223D", "rows": "none", "fit": 5, "calm": false},
+    {"name": "Moving box", "body": "count layout, a flat cardboard box symbol beside the big day count", "move": "symbol", "holds": "number = days left, line = latest date", "own": false, "ground": "#13213F, #1E2F55, #E9A944 cardboard, #FFFFFF; dark #0B1429, #172446", "rows": "none", "fit": 4, "calm": false},
+    {"name": "Lane home", "body": "a lane from today to the door, planned and latest days as marks", "move": "lane", "holds": "dot = today, marks = 26 and 31", "own": false, "ground": "#102A43, #1C3B5A, #7FD1AE mint, #FFFFFF; dark #0A1B2C, #15304A", "rows": "none", "fit": 3, "calm": false},
+    {"name": "Just the days", "body": "big number, the two dates in type, one box", "move": "digits", "holds": "number = days left, text = 26 and 31", "own": false, "ground": "#FFFFFF, #F2F4F8, #1F4FD1, #111827; dark #111827, #1F2937", "rows": "none", "fit": 4, "calm": true}
+  ]
+}
