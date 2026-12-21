@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "days left to 26 December (planned) and, beside it, to 31 December (at the latest)",
+  "asked": "Apple style, liquid glass, dark blue, modern; now: make it more beautiful",
+  "theme": "moving house",
+  "manner": "frosted glass",
+  "build": "holidays",
+  "ideas": [
+    {"name": "Glass timeline", "body": "frosted pane on deep navy, two counts side by side, a track from today to 31 with 26 and 31 as marks", "move": "lane", "holds": "amber number = days to 26, white = days to 31, track = where today stands", "own": false, "ground": "#1F3B70 navy, #0B1733, #F2B84B amber, #FFFFFF; dark #16294F, #060C1C", "rows": "none", "fit": 5, "calm": false},
+    {"name": "Moving box glass", "body": "frosted pane, cardboard box symbol beside the two counts", "move": "symbol", "holds": "numbers = days, box = theme", "own": false, "ground": "#1C3566, #0C1835, #E9A944, #FFFFFF; dark #132650, #070E20", "rows": "none", "fit": 4, "calm": false},
+    {"name": "Two keys", "body": "two frosted tiles, one per date, the planned one lit amber", "move": "keys", "holds": "tile 1 = 26, tile 2 = 31", "own": false, "ground": "#18305C, #0A1530, #F2B84B, #FFFFFF; dark #10224A, #050B1A", "rows": "none", "fit": 4, "calm": false},
+    {"name": "Quiet glass", "body": "one pane, two numbers in type", "move": "digits", "holds": "numbers = days", "own": false, "ground": "#1A2E55, #0B1733, #9CC2FF, #FFFFFF; dark #121F3D, #060C1C", "rows": "none", "fit": 4, "calm": true}
+  ]
+}
